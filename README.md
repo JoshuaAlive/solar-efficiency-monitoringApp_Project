@@ -1,4 +1,5 @@
 🌞 Solar Panel Efficiency Monitoring App
+
 📌 Project Overview
 
 The Solar Panel Efficiency Monitoring App is designed to track, analyze, and improve the performance of solar panels in real-time. It helps users (homeowners, schools, and solar farms) monitor efficiency, detect faults early, and optimize energy usage for cost savings and sustainability.
